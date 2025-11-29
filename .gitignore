@@ -1,0 +1,5 @@
+.env
+generated_content.txt
+temp_img_*.png
+__pycache__/
+venv/
